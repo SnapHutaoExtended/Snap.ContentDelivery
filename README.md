@@ -1,6 +1,8 @@
 # Snap.ContentDelivery
 
-Public source, build provenance, and signed content manifest for the local Hutao Remastered port.
+[SnapHutaoExtended](https://github.com/SnapHutaoExtended) maintains this public fork of [IannTao/Snap.ContentDelivery](https://github.com/IannTao/Snap.ContentDelivery). It contains source files, a signed content manifest and supporting files from the upstream Hutao Remastered port. The provenance and client contract below describe that port. The [third-party notices](THIRD_PARTY_NOTICES.md) describe the separately distributed binary.
+
+[Source repositories](https://docs.hutao.dakang233.com/en/development/repositories) · [Snap Hutao Extended client](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended) · [Windows downloads](https://docs.hutao.dakang233.com/en/download) · [Report an issue](https://docs.hutao.dakang233.com/en/statements/bug-report)
 
 ## Contents
 
@@ -12,7 +14,7 @@ Public source, build provenance, and signed content manifest for the local Hutao
 - `manifest.pub.pem` — public verification key. The client embeds the same key and does not trust the repository copy.
 - `scripts/sign-manifest.ps1`, `scripts/verify-manifest.ps1` — maintainer signing and verification tools.
 
-## Client contract
+## Upstream client contract
 
 1. The host fetches this repository from the fixed URL `https://github.com/CeruleanCode/Snap.ContentDelivery.git` (branch `main`).
 2. It verifies `manifest.sig` over the raw `manifest.json` bytes using the embedded public key.
